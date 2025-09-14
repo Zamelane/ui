@@ -1,0 +1,22 @@
+{
+  "name": "ui",
+  "version": "0.0.1",
+  "description": "Fennecjs ui library",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "engines": {
+    "bun": ">=2.0.0"
+  }
+}
